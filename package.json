@@ -39,13 +39,13 @@
     "babel-loader": "^8.0.6",
     "css-loader": "^3.2.0",
     "del": "^5.1.0",
-    "gulp": "^4.0.2",
+    "gulp": "^5.0.1",
     "gulp-concat": "^2.6.1",
     "gulp-header": "^2.0.9",
     "http-server": "^0.12.3",
     "typescript": "^3.7.4",
     "webpack": "^5.107.2",
-    "webpack-cli": "^3.3.10"
+    "webpack-cli": "^7.0.3"
   },
   "dependencies": {
     "lit-element": "^2.2.1"
